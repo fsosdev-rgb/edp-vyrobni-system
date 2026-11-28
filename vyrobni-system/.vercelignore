@@ -1,0 +1,13 @@
+.git/
+.next/
+.cache/
+.pnpm-store/
+node_modules/
+output/
+tmp/
+test-results/
+playwright-report/
+docs/screenshots/
+.env*
+*.tsbuildinfo
+Spustit-lokalne.command
